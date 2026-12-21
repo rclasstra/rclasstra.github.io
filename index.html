@@ -332,24 +332,17 @@
           <div style="display:flex;align-items:center;gap:16px">
             <div class="dl-card-icon android">🤖</div>
             <div>
-              <div class="role">For students &amp; teachers</div>
+              <div class="role">For students</div>
               <h3>Android App</h3>
-              <span class="tag ready" style="margin-top:4px;display:inline-block">Coming soon</span>
             </div>
           </div>
-          <p>Native Android app that wraps the full classroom interface. Install the APK directly from your teacher's classroom server over the local WiFi — no Google Play needed. Join quizzes, view lessons, check in to attendance, and review your progress.</p>
+          <p>Native Android app for students. Install the APK directly from your teacher's classroom server over the local WiFi — no Google Play needed. Join quizzes, view lessons, check in to attendance, and review your progress.</p>
           <div class="dl-meta">
             <div class="dl-meta-item">📱 Android 8.0+</div>
-            <div class="dl-meta-item">⚙️ ARM64</div>
-            <div class="dl-meta-item">🔒 LAN sideload</div>
+            <div class="dl-meta-item">💾 ~30 MB</div>
+            <div class="dl-meta-item">🔒 ARM64</div>
           </div>
           <div class="dl-actions">
-            <div class="dl-qr-row">
-              <div class="dl-qr-text">
-                <strong style="font-size:.95rem">📲 Get it from the classroom server</strong>
-                <p>While on the classroom WiFi, open the link your teacher shared, scroll down to "Get the app" and tap <strong>Android app</strong>. The APK downloads and installs directly — no internet required.</p>
-              </div>
-            </div>
             <a href="https://github.com/chardestrada/rClassTra/releases/latest/download/rclasstra.apk" class="btn btn-dl btn-dl-android" download>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
               Download Android APK
@@ -357,7 +350,7 @@
           </div>
           <div class="dl-note">
             <span>💡</span>
-            <span>Enable "Install from unknown sources" in Android settings before installing. The APK is also served directly at <strong>/download/android</strong> from the classroom server.</span>
+            <span>The APK is also available directly from the teacher's app at <strong>/download/android</strong> while on the classroom network.</span>
           </div>
         </div>
 
@@ -368,70 +361,59 @@
             <div>
               <div class="role">For teachers</div>
               <h3>Windows Desktop App</h3>
-              <span class="tag ready" style="margin-top:4px;display:inline-block">Available · v1.0.3</span>
             </div>
           </div>
-          <p>The full classroom server packaged as a portable Windows executable. Double-click to run — no installation or Node.js required. Includes the server, all student interfaces, and the teacher dashboard. Designed for faculty laptops on Windows 10/11.</p>
+          <p>The full classroom server packaged as a Windows installer. One click to run — no Node.js or command line needed. Includes the server, all student interfaces, and the teacher dashboard. Designed for faculty laptops.</p>
           <div class="dl-meta">
             <div class="dl-meta-item">🪟 Windows 10/11</div>
-            <div class="dl-meta-item">💾 ~178 MB</div>
-            <div class="dl-meta-item">⚙️ x64 portable</div>
+            <div class="dl-meta-item">💾 ~186 MB</div>
+            <div class="dl-meta-item">⚙️ x64</div>
           </div>
           <div class="dl-actions">
             <a href="https://github.com/chardestrada/rClassTra/releases/latest/download/rClassTra-Setup.exe" class="btn btn-dl btn-dl-windows" download>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-              Download Windows App
+              Download Windows Installer
             </a>
-            <a href="https://forms.gle/k2a6MiBhMTw2Tgzc8" target="_blank" rel="noopener" class="btn btn-ghost btn-sm" style="text-align:center">📝 Request a copy instead</a>
+            <a href="https://forms.gle/k2a6MiBhMTw2Tgzc8" target="_blank" rel="noopener" class="btn btn-ghost btn-sm" style="text-align:center">📝 Request a copy</a>
           </div>
           <div class="dl-note">
-            <span>⚡</span>
-            <span>Portable executable — just run it. The app also serves the Android APK to students on your classroom network automatically once it's placed in the <strong>mobile-dist</strong> folder.</span>
+            <span>💡</span>
+            <span>Install once on the teacher's laptop, then share the classroom link. Students connect from any browser or the Android app.</span>
           </div>
         </div>
 
-        <!-- Browser / iOS -->
+        <!-- Browser -->
         <div class="dl-card browser reveal" style="transition-delay:.16s">
           <div style="display:flex;align-items:center;gap:16px">
             <div class="dl-card-icon browser">🌐</div>
             <div>
-              <div class="role">For everyone · iOS · any OS</div>
+              <div class="role">For anyone</div>
               <h3>Web Browser</h3>
-              <span class="tag ready" style="margin-top:4px;display:inline-block">Always available</span>
             </div>
           </div>
-          <p>No installation needed. Open the classroom link in any modern browser on any device — phone, tablet, or laptop. Works on iOS Safari, Android Chrome, and any desktop browser. Full quiz, attendance, and materials experience.</p>
+          <p>No installation needed. Open the classroom link in any modern browser on any device — phone, tablet, or laptop. Works on iOS (Safari), Android (Chrome), and any desktop browser. The full experience, instantly.</p>
           <div class="dl-meta">
-            <div class="dl-meta-item">🍎 iOS · Safari</div>
-            <div class="dl-meta-item">🤖 Android · Chrome</div>
-            <div class="dl-meta-item">💻 Any desktop</div>
+            <div class="dl-meta-item">📱 iOS · Android</div>
+            <div class="dl-meta-item">💻 Any OS</div>
+            <div class="dl-meta-item">🚀 No install</div>
           </div>
           <div class="dl-actions">
             <div class="dl-qr-row">
               <div class="dl-qr-text">
                 <strong style="font-size:.95rem">Open the classroom link</strong>
-                <p>Your teacher shares a link like <code style="background:rgba(255,255,255,.08);padding:2px 6px;border-radius:5px;font-size:.82rem">http://rclasstra.local:3000</code> — just open it in your browser. No download required.</p>
+                <p>Your teacher shares a link like <code style="background:rgba(255,255,255,.08);padding:2px 6px;border-radius:5px;font-size:.82rem">http://rclasstra.local:3000</code> — open it in your browser to get started.</p>
               </div>
             </div>
           </div>
           <div class="dl-note">
             <span>🍎</span>
-            <span>iPhone/iPad: use Safari and tap <strong>Share → Add to Home Screen</strong> for a full-screen app-like shortcut. No App Store needed.</span>
+            <span>iPhone &amp; iPad users: use Safari and tap <strong>Share → Add to Home Screen</strong> for an app-like shortcut.</span>
           </div>
         </div>
 
       </div>
 
-      <!-- Desktop from server section -->
       <div class="dl-section-note reveal" style="margin-top:32px">
-        <span style="font-size:1.3rem;flex-shrink:0">🖥️</span>
-        <div>
-          <strong>Teachers: get the desktop app directly from the classroom server.</strong>
-          <br>Once rClassTra is running on a teacher's laptop, any device on the same network can download the apps at <code style="background:rgba(255,255,255,.08);padding:1px 6px;border-radius:4px;font-size:.82rem">/download/desktop</code> (Windows) and <code style="background:rgba(255,255,255,.08);padding:1px 6px;border-radius:4px;font-size:.82rem">/download/android</code> (APK) — no internet required.
-        </div>
-      </div>
-
-      <div class="dl-section-note reveal" style="margin-top:16px">
         <span style="font-size:1.3rem;flex-shrink:0">🔒</span>
         <span><strong>Your data never leaves your network.</strong> All apps connect to the teacher's laptop — there's no cloud backend and no data sent to external servers. Student records, quiz answers, and attendance stay on-site.</span>
       </div>
